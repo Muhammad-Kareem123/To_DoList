@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Task Manager</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2><i class="fas fa-clipboard-check"></i> Task Manager</h2>
+        </div>
+        <div class="form">
+            <input id="inp" type="text" placeholder="Add a new task...">
+        </div>
+        <div class="tasks">
+            <ul id="task-list">
+                <!-- Tasks will be added here by JavaScript -->
+            </ul>
+            <div id="empty-list" class="empty-list">No tasks yet. Add a new task!</div>
+        </div>
+        <div class="btn">
+            <button id="btn_add" type="button"><i class="fas fa-plus"></i> Add Task</button>
+        </div>
+    </div>
+    <script src="java.js"></script>
+</body>
+</html>
